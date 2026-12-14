@@ -27,6 +27,7 @@ def rgb_to_hex(rgb):
 def format_inr(amount):
     """Whole rupees in the Indian digit grouping: 1234567 -> '₹12,34,567', 999 -> '₹999'.
     Rounds to the nearest rupee first. Negative amounts get a minus sign: '-₹1,500'."""
+    # AI-assisted (ChatGPT/Codex), checked by me.
     n = int(round(amount))
     sign = "-" if n < 0 else ""
     digits = str(abs(n))

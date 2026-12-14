@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+out/
+.pytest_cache/
+.pytest-tmp/
+DV_*_Report.docx
+DV_*_AI_Log.csv
+Report.md
