@@ -30,3 +30,6 @@ def test_format_inr_uses_indian_grouping():
 
 def test_nice_ceiling_keeps_boundary_value():
     assert viz_utils.nice_ceiling(250) == 250
+
+def test_pct_share_divides_by_total():
+    assert viz_utils.pct_share([1, 1, 2]) == [25.0, 25.0, 50.0]
