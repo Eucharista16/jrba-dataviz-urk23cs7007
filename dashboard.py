@@ -20,7 +20,7 @@ def build_dashboard(sales,bills):
     buttons=[]
     for i,opt in enumerate(opts):
         mask=[j//3==i for j in range(len(opts)*3)]; buttons.append(dict(label=opt,method='update',args=[{'visible':mask},{'title.text':f'Thenkoodu Kaapi — {opt}'}]))
-    fig.update_layout(title=f'Thenkoodu Kaapi — {opts[0]}',updatemenus=[dict(buttons=buttons,active=0,x=1,y=1.18)],height=760,template='plotly_white'); fig.update_yaxes(rangemode='tozero',row=1,col=1,title='Revenue (₹)'); fig.update_xaxes(title='Month',row=1,col=1); fig.update_xaxes(rangemode='tozero',title='Revenue (₹)',row=2,col=1); fig.update_yaxes(title='Category',row=2,col=1); fig.update_xaxes(title='Hour',row=2,col=2); return fig
+    fig.update_layout(title=f'Thenkoodu Kaapi — {opts[0]}',updatemenus=[dict(buttons=buttons,active=0,x=1,y=1.18)],height=760,template='plotly_white',showlegend=False); fig.update_yaxes(rangemode='tozero',row=1,col=1,title='Revenue (₹)'); fig.update_xaxes(title='Month',row=1,col=1); fig.update_xaxes(rangemode='tozero',title='Revenue (₹)',row=2,col=1); fig.update_yaxes(title='Category',row=2,col=1); fig.update_xaxes(title='Hour',row=2,col=2); return fig
 def write_dashboard(fig,path='docs/index.html'):
     os.makedirs(os.path.dirname(path) or '.',exist_ok=True); fig.write_html(path,include_plotlyjs='cdn',full_html=True); return path
 def main(argv=None):
