@@ -36,3 +36,6 @@ def test_pct_share_divides_by_total():
 
 def test_moving_average_includes_current_value():
     assert viz_utils.moving_average([1, 2, 3, 4, 5], 3) == [None, None, 2.0, 3.0, 4.0]
+
+def test_scale_colour_uses_full_range():
+    assert viz_utils.scale_colour(150, 100, 200) == "#80B8D8"
