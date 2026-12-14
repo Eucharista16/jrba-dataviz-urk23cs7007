@@ -1,10 +1,10 @@
 # Thenkoodu Kaapi data visualization
 
-**Repository:** `https://github.com/Eucharista16/jrba-dataviz-urk23cs7007` (target URL; repository creation and push are pending).
+**Repository:** [jrba-dataviz-urk23cs7007](https://github.com/Eucharista16/jrba-dataviz-urk23cs7007) (public).
 
-**Live dashboard:** `https://eucharista16.github.io/jrba-dataviz-urk23cs7007/` (target URL; Pages deployment and live checks are pending).
+**Live dashboard:** [Open the interactive dashboard](https://eucharista16.github.io/jrba-dataviz-urk23cs7007/) (GitHub Pages, `/docs`).
 
-Create the public repository with the exact name `jrba-dataviz-urk23cs7007`. Enable GitHub Pages from branch `main`, folder `/docs`.
+The repository is public. GitHub Pages is deployed from branch `main`, folder `/docs`. The latest Actions checks passed.
 
 Install dependencies with `pip install -r requirements.txt`. Run from the repository root.
 
