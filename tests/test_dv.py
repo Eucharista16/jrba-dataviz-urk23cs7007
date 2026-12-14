@@ -33,3 +33,6 @@ def test_nice_ceiling_keeps_boundary_value():
 
 def test_pct_share_divides_by_total():
     assert viz_utils.pct_share([1, 1, 2]) == [25.0, 25.0, 50.0]
+
+def test_moving_average_includes_current_value():
+    assert viz_utils.moving_average([1, 2, 3, 4, 5], 3) == [None, None, 2.0, 3.0, 4.0]

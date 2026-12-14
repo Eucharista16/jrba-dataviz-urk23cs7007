@@ -71,7 +71,8 @@ def moving_average(values, window=7):
         if i < window - 1:
             out.append(None)
         else:
-            part = values[i - window:i]
+            # AI-assisted (ChatGPT/Codex), checked by me.
+            part = values[i - window + 1:i + 1]
             out.append(round(sum(part) / window, 2))
     return out
 
