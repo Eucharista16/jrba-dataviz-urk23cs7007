@@ -27,3 +27,6 @@ def test_hex_to_rgb_accepts_hash_and_short_form():
 
 def test_format_inr_uses_indian_grouping():
     assert viz_utils.format_inr(124582860) == "₹12,45,82,860"
+
+def test_nice_ceiling_keeps_boundary_value():
+    assert viz_utils.nice_ceiling(250) == 250
