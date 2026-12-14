@@ -29,8 +29,16 @@ def format_inr(amount):
     Rounds to the nearest rupee first. Negative amounts get a minus sign: '-₹1,500'."""
     n = int(round(amount))
     sign = "-" if n < 0 else ""
-    s = f"{abs(n):,}"
-    return f"{sign}₹{s}"
+    digits = str(abs(n))
+    if len(digits) > 3:
+        groups = []
+        last = digits[-3:]
+        leading = digits[:-3]
+        while leading:
+            groups.insert(0, leading[-2:])
+            leading = leading[:-2]
+        digits = ",".join(groups + [last])
+    return f"{sign}₹{digits}"
 
 
 def nice_ceiling(x):

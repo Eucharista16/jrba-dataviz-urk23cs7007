@@ -24,3 +24,6 @@ def test_dashboard_has_one_option_per_outlet(sales):
 def test_hex_to_rgb_accepts_hash_and_short_form():
     assert viz_utils.hex_to_rgb("#E69F00") == (230, 159, 0)
     assert viz_utils.hex_to_rgb("#fff") == (255, 255, 255)
+
+def test_format_inr_uses_indian_grouping():
+    assert viz_utils.format_inr(124582860) == "₹12,45,82,860"
