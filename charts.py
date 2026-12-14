@@ -22,7 +22,7 @@ def _base(title,x,y):
 def chart_q1(monthly):
     fig,ax=_base("Revenue rose to a May peak before easing","Month in 2025","Revenue (₹)"); ax.plot(monthly.index,monthly.values,marker="o",color=PALETTE["blue"]); ax.tick_params(axis="x",rotation=45); ax.set_ylim(bottom=0); return fig
 def chart_q2(outlets):
-    fig,ax=_base("T Nagar earns the most","Revenue (₹)","Outlet"); s=outlets.sort_values(); ax.barh(s.index,s.values,color=PALETTE["blue"]); ax.set_xlim(left=0); return fig
+    fig,ax=_base("T Nagar earns the most","Revenue (₹)","Outlet"); s=outlets.sort_values(); ax.barh(s.index,s.values,color=PALETTE["blue"]); ax.set_xlim(left=0); ax.tick_params(axis="y",labelsize=8); fig.subplots_adjust(left=.30); return fig
 def chart_q3(mix):
     fig,ax=_base("Filter Coffee leads revenue at every outlet","Outlet","Revenue share (%)"); mix.plot(kind="bar",stacked=True,ax=ax,color=[CATEGORY_COLOURS[c] for c in CATEGORIES]); ax.set_ylim(0,100); ax.tick_params(axis='x',labelrotation=40,labelsize=8); ax.legend(ncol=1,fontsize=8,loc='center left',bbox_to_anchor=(1.02,.5),frameon=False); fig.tight_layout(rect=(0,.05,.76,1)); return fig
 def chart_q4(bills,stats):
